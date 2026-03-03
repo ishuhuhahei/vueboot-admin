@@ -1,3 +1,14 @@
+---
+AIGC:
+    ContentProducer: Minimax Agent AI
+    ContentPropagator: Minimax Agent AI
+    Label: AIGC
+    ProduceID: 210f41a413483466624e20a9f82599de
+    PropagateID: 210f41a413483466624e20a9f82599de
+    ReservedCode1: 30460221008c85175ab93c3d4420c9225a74ac37192a3d3ae8369c358a299851ce09517ae4022100828d155171d69ae11c3ceb3c6d5899061b5a9e31683bf970a86fbe062e6ba8f3
+    ReservedCode2: 304402203b5165375f6bde8e8cc530c2a702fd8b12231a999e2e7bc437dffca503fe371702203668eeadfe56b86eaa5bd4e5a6b14076c5a93193f751a9b15e0ba27132bcf707
+---
+
 # VueBoot-Admin
 
 基于 Vue 3 + Spring Boot 3 的后端管理系统
